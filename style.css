@@ -1,0 +1,35 @@
+.container{
+    border: 2px solid black;
+    width: 400px;
+    height: 460px;
+}
+button{
+    width: 97px;
+    height: 77px;
+    border-radius: 5px;
+    font-size: larger;
+    background-color: grey;
+    color: white;
+}
+input{
+    border: 2px solid black;
+    width: 392px;
+    height: 70px;
+    background-color: rgb(224, 220, 220);
+    font-weight: bolder;
+    font-size: 60px;
+    text-align: right;
+}
+.display{
+    padding-left: 450px;
+    padding-top: 100px;
+}
+.c{
+    background-color: red;
+}
+.d{
+    background-color: lawngreen;
+}
+.b{
+    background-color: rgb(69, 69, 247);
+}
